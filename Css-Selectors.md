@@ -25,3 +25,12 @@ There can only be one ID for an specific element, an ID cannot be used twice.
 There are other approaches, to give specificity, the idea is not to have ID all over the page
 
 ## The class Selctor: 
+We will follow a similar idea as an ID # we can have groups of elements and style them similarly. A class selector can be used for multiple and different elements all accross the page. Is like a **Sticker** that we put into the elements that we want to return to and have them with specific characteritics. The sintax is .class name {attributes}
+
+## Descendant selector
+This one will help us with elemets nested in other element, similar to parent child concept or inheritance.
+syntax is  element1+space+element2 {attributes}
+ex: select all the <a>s nested inside an <li>
+li a {attributes}
+
+This can also be mixed with classes. If we have a parent element and we callout any element that is its children somewhere, it doesn't matter how many levels below the children element is, it will be considered.
