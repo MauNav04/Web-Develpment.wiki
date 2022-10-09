@@ -34,3 +34,19 @@ ex: select all the <a>s nested inside an <li>
 li a {attributes}
 
 This can also be mixed with classes. If we have a parent element and we callout any element that is its children somewhere, it doesn't matter how many levels below the children element is, it will be considered.
+
+## Adjacent Selector
+This one selects an element immediately preceeded by another element. The elements are in the same level, there is no parent-child relation.
+syntax: element 1 + element2 {}
+
+## Direct descendant/child
+Simial to the descendant selector, but at the name explains this time the relation has to be direct.
+Syntax element1 > directchild {}
+
+## Attribute selector
+Selects an element based on a particular attribute
+input[type="text"]{}
+
+There are different examples for this attribute selector, there are ways to make it able to select a wider range of options changing the synyax.
+
+*** _IF we have a class_ or an attirbuta that is the same across different elements we can do element.attribute  in order to access to the attribute of that specific element only
