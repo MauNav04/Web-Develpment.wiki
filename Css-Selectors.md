@@ -50,3 +50,14 @@ input[type="text"]{}
 There are different examples for this attribute selector, there are ways to make it able to select a wider range of options changing the synyax.
 
 *** _IF we have a class_ or an attirbuta that is the same across different elements we can do element.attribute  in order to access to the attribute of that specific element only
+
+## Pseudo classes
+These are keywords added to a selector that specifies a special state of the selected element
+:hover 
+:active
+:checked
+:nth-of-type()
+Are some examples, here you can use the pseudo classes to add fuctionality to an element.
+All of then use a colon(:) at the beginning
+
+## Pseudo elements
