@@ -61,3 +61,29 @@ Are some examples, here you can use the pseudo classes to add fuctionality to an
 All of then use a colon(:) at the beginning
 
 ## Pseudo elements
+We should use (::) to select them ...
+::after - When you use a class to define an element or section of the page - you can add something that appears or happens after the class is used
+::before
+::first-line
+::first-letter
+::selection
+
+Pseudo classes are states - pseudo elements are sections or parts of an element
+
+##The Cascade
+
+The order your styles are declared in and linked to matters!
+If an attribute is declared for a certain element, we must keep the logic of what we're doing. CSS takes the last input of an element and that would be the final result. If we want something to be a certain color but X lines latter we change that color, the last input is the one that'll be shown to the user.
+
+##SPECIFICITY
+This concept relates to how specific your being when styling an element. 
+If you have two elements with the same type of selectors, the one that has the most selectors of its type will win... but there's more.
+The selectors have a hierarchy of relevance:
+IDs > Class, Attribute, pseudo class slectors > Element and pseudo element selectors
+
+And this hierarchy will be maintained independently of the amount of selectors of a type that we have... 10 element selectors is not equal to a class selector for example.
+** It's woth mentioning that if you have two sections conflicting on the style of an element or section those wont be considered, but if there are more non-conlficting styles, those WILL actually be considered.
+
+![msg1811474736-5938](https://user-images.githubusercontent.com/50973343/206954286-13feb633-fe17-4936-8795-bc7ac822c8e2.jpg)
+
+![msg1811474736-5939](https://user-images.githubusercontent.com/50973343/206954294-fca5005d-05d2-4b4a-a8ff-c3f7a016533b.jpg)
