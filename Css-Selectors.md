@@ -102,9 +102,3 @@ Some properties can be inherited through the elements.
 One element will inherit properties from its closest parent.
 There are some components that don't follow this behavior, but it can be forced in a certain property through the command "inherit".
 Not all properties can be inherited.
-
-
-# THE BOX MODEL
-This makes reference at a concept that in CSS every elements is treated as a box.
-Every elements has a box that manages the content, another for the margins and a different box for the padding.
-Starting from the box content, we can change the width and height for this box.
