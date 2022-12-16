@@ -70,16 +70,16 @@ We should use (::) to select them ...
 
 Pseudo classes are states - pseudo elements are sections or parts of an element
 
-##The Cascade
+## The Cascade
 
 The order your styles are declared in and linked to matters!
 If an attribute is declared for a certain element, we must keep the logic of what we're doing. CSS takes the last input of an element and that would be the final result. If we want something to be a certain color but X lines latter we change that color, the last input is the one that'll be shown to the user.
 
-##SPECIFICITY
+## SPECIFICITY
 This concept relates to how specific your being when styling an element. 
 If you have two elements with the same type of selectors, the one that has the most selectors of its type will win... but there's more.
 The selectors have a hierarchy of relevance:
-IDs > Class, Attribute, pseudo class slectors > Element and pseudo element selectors
+IDs > Class, Attribute, pseudo class selectors > Element and pseudo element selectors
 
 And this hierarchy will be maintained independently of the amount of selectors of a type that we have... 10 element selectors is not equal to a class selector for example.
 ** It's woth mentioning that if you have two sections conflicting on the style of an element or section those wont be considered, but if there are more non-conlficting styles, those WILL actually be considered.
@@ -87,3 +87,24 @@ And this hierarchy will be maintained independently of the amount of selectors o
 ![msg1811474736-5938](https://user-images.githubusercontent.com/50973343/206954286-13feb633-fe17-4936-8795-bc7ac822c8e2.jpg)
 
 ![msg1811474736-5939](https://user-images.githubusercontent.com/50973343/206954294-fca5005d-05d2-4b4a-a8ff-c3f7a016533b.jpg)
+
+## Inline styles
+This are more specific than ID's. It's when you style a certain element directly from the html section.
+<a style="x">dasda</a> -> It's in the same html line.
+**Not good practice
+
+## !Important
+This is a rule that will win over any kind of specificity. Just add "!important" at the end of a property.
+It's not a very good practice but might be useful.
+
+## CSS Inheritance
+Some properties can be inherited through the elements. 
+One element will inherit properties from its closest parent.
+There are some components that don't follow this behavior, but it can be forced in a certain property through the command "inherit".
+Not all properties can be inherited.
+
+
+# THE BOX MODEL
+This makes reference at a concept that in CSS every elements is treated as a box.
+Every elements has a box that manages the content, another for the margins and a different box for the padding.
+Starting from the box content, we can change the width and height for this box.
