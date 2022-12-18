@@ -20,11 +20,12 @@ border-radius: 10 px // this help to round the corners of the border-box & creat
 ## Padding 
 It is the space between the Content and the Border box
 Padding left/right/top/bottom
-- Shorthand:
-** v1: padding: val // the val given will set the padding for all sides of the box
-** v2: padding: val // vertical horizontal
-** v3: padding: val // top horizontal bottom
-** v4: padding: val // top right bottom left
+
+Shorthand:
+* v1: padding: val // the val given will set the padding for all sides of the box
+* v2: padding: val // vertical horizontal
+* v3: padding: val // top horizontal bottom
+* v4: padding: val // top right bottom left
 
 ## Margin
 It's the space between the border of an element and another element
