@@ -6,10 +6,10 @@ Starting from the content box, we can change the width and height for this box a
 ## Border box
 Usually we manage borders in pixels. They are small usually and mostly with the same size all accross the interaction.
 We need the three below options in order for the border to be displayed
-border-width
-border-color
-border-style
-box-sizing: border box // this propery adds a border without increasing the size of your content box
+* border-width
+* border-color
+* border-style
+* box-sizing: border box // this propery adds a border without increasing the size of your content box
 
 *We can style just one side of the border-box if required
 There's a shorter version for setting the border properties that is:
@@ -28,6 +28,7 @@ Shorthand:
 * v4: padding: val // top right bottom left
 
 ## Margin
-It's the space between the border of an element and another element
+It's the space between the border of an element and another element.
+
 It can be set to the four sides of the box as well
  
