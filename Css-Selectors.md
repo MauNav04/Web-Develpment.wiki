@@ -85,9 +85,9 @@ And this hierarchy will be maintained independently of the amount of selectors o
 ** It's worh mentioning that if you have two sections conflicting on the style of an element or section those wont be considered, but if there are more non-conlficting styles, those WILL actually be considered.
 ** If you have an element with a defined class but in css you define a style for those type of elements in general, that element will take that style despite of having an specific class. Once you define a style for that class, then it will overide it.
 For example:
-<section class="x"> </seection>
+"<section class="x"> </seection>"
 
-section{bg-color="blue"}
+section{bg-color="blue";}
 
 The section with class x will have a bg-color of blue despite of being of the x class.
 
