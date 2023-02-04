@@ -47,7 +47,7 @@ Margin and padding will create an effect but will only affect other elements in 
 **Absolute units:** Pixels (px) is the most used one, there are others...
 
 
-**Relative units: **
+**Relative units:**
 * Percentages: sometimes are relative to its pared and other times it's a values from the element itself.
 Properties as width will be relative to the width of the parent element.
 Other propertres as inline-height will be based on the font-size of the element itself.
