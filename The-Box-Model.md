@@ -32,3 +32,19 @@ It's the space between the border of an element and another element.
 
 It can be set to the four sides of the box as well
  
+## Display
+It has a lot of different values. We are going to focuse on three of them to start:
+* Inline: Elements that meet this property are hard to edit acording to width/height/padding/margin.
+Things like width and height won't do anything.
+Margin and padding will create an effect but will only affect other elements in the same line than the one that's being edited. Elements located above or below that element will be overlaped by the space of it.
+
+* Block: Block elements respect all the parameters width/height/padding/margin.
+
+
+* Inline-Block: It works as the inline display but respecting the width/height/padding/margin values.
+
+## More CSS units
+Absolute units: Pixels (px) is the most used one, there are others...
+
+Relative units: 
+* Percentages: sometimes are relative to its pared and other times it's a values from the element itself.
