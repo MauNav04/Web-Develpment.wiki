@@ -51,3 +51,6 @@ Margin and padding will create an effect but will only affect other elements in 
 * Percentages: sometimes are relative to its pared and other times it's a values from the element itself.
 Properties as width will be relative to the width of the parent element.
 Other propertres as inline-height will be based on the font-size of the element itself.
+* Ems: the basic concept of this unit is that it is relative to the font-size of the parent element.
+If we have an **article** and inside it we have an **h2** and the font-size of the article is set to 30px and the font-size of the h2 is 2em, then the font-size of the h2 will be of 60px.
+This unit can also be used for "margin", "padding" and other properties, but for these other properties, the value will be relative to the font-size of the element itself.
