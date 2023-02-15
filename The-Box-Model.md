@@ -54,3 +54,5 @@ Other propertres as inline-height will be based on the font-size of the element 
 * Ems: the basic concept of this unit is that it is relative to the font-size of the parent element.
 If we have an **article** and inside it we have an **h2** and the font-size of the article is set to 30px and the font-size of the h2 is 2em, then the font-size of the h2 will be of 60px.
 This unit can also be used for "margin", "padding" and other properties, but for these other properties, the value will be relative to the font-size of the element itself.
+* Rems: very similar to ems, but instead on referencing the font-size of the parent element, it is based on the root element font-size (i.e the html element). So this is a scale for all the document and everything will change based on a single metric standard. 
+Note: ems and rems are often used together, ems are used mor for reusable components.
