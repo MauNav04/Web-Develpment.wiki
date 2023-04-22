@@ -22,4 +22,12 @@ Afectos other four porperties (top,right, bottom and left)
 
 4. Fixed: Similar to absolute, but it doesn't consider any parent elements. Its always positioned relatively to the Initial containing block. A fixed element will always remain visible in screen. Is not affected by scorlling.
 
+## Transitions
+This will give the sense of animation objects or attributes.
+You can select an entre object and all its properties will take a certian amount of time to change.
+You can also select an specific property and specify a time for its transition.
+It is also possible to set a time before the transition begins. (A delay)
+
+There also timing functions that will give different behaviors through time to the properties transitions.
+
 
