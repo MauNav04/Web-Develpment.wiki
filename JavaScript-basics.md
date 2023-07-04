@@ -30,7 +30,16 @@ More compact syntax for functions.
 
 There's a way to make this functions even more compact, with **Implicit returns**
 We can use () instead of {} to define the function's body. By doing this we can omit the return word.
-We can also omit the parenthesis at all if the body is not too large.
+We can also omit the parenthesis at all. In both cases the body of the function has to be a single expression.
 
 ![image](https://github.com/MauNav04/Web-Develpment/assets/50973343/c917494e-931d-4309-87ee-5b574eb34fc9)
+
+### setTimeout & setInterval (buffering, delay)
+setTimeout is a buffer that delays a determined protion of code for an specific amount of time.
+
+setInterval repeats a portion of code every time that an specific amount of time passes.
+
+## Document Object
+The document object in JavaScript maps the componets in HTML and their styling in CSS in a JS object, this allows the programer to interact with the HTML and CSS directly using JS.
+
 
